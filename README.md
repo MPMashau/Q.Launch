@@ -10,7 +10,8 @@ A quick-links app that opens the ARC, student portal, and qualifications website
 2. Unzip the folder
 3. Open RI Quick Access.exe. /
 4. PIN TO TASKBAR
-5. <img width="605" height="266" alt="Screenshot 2026-11-24 125258" src="https://github.com/user-attachments/assets/560a3ad7-aa3a-4014-b14b-045c989403a8" />
+<img width="856" height="673" alt="Screenshot 2026-12-06 073002" src="https://github.com/user-attachments/assets/cde81d51-66eb-4573-a6a4-346b200c817f" />
+
 
 <hr>
 <er>Benefits of working on this project</er>
